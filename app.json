@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Quick Bites",
+    "slug": "client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/food-delivery.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/food-delivery.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f6ad88"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/food-delivery.png",
+        "backgroundColor": "#f6ad88"
+      },
+      "package": "com.ghulammohiudin.client"
+    },
+    "web": {
+      "favicon": "./assets/food-delivery.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1dde74d8-d8ee-40c5-8000-368734bfbf13"
+      }
+    }
+  }
+}
